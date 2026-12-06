@@ -1,0 +1,94 @@
+{
+  "files": [
+    {
+      "path": "kubejs/assets/kubejs/textures/block/diumoon_ore.png",
+      "size": 449,
+      "sha1": "47e68ad99d4058759ff959a39325f997f3e143c5",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/block/diumoon_ore.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_axe.png",
+      "size": 200,
+      "sha1": "f58cf8eb022dad5c431dc48e6df663636edeb517",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_axe.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_boots.png",
+      "size": 119,
+      "sha1": "d8e40b88253b25cdcef01aef752f23bf72078729",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_boots.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_chestplate.png",
+      "size": 164,
+      "sha1": "8f146f5c841b9abb38ec7c8d31ba281ee509a97c",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_chestplate.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_helmet.png",
+      "size": 149,
+      "sha1": "ff2a24401f448afc728c6a031f4bd0fab9ff63b2",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_helmet.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_hoe.png",
+      "size": 153,
+      "sha1": "c000a238a3a23c564484ef1e5f0b82ee67628e47",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_hoe.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_ingot.png",
+      "size": 149,
+      "sha1": "6ef77bf74e1da7585cef23f6d0034c3ed771ff8a",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_ingot.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_leggings.png",
+      "size": 149,
+      "sha1": "2ff71af7de31edcfcf73bf36119b76c689dcc266",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_leggings.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_pickaxe.png",
+      "size": 178,
+      "sha1": "5af01ce69a482daaa80f3a36f0f3f4538bf0bd2c",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_pickaxe.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_shovel.png",
+      "size": 186,
+      "sha1": "2fd9d845e1a2c4a49b3e083f5115cf9d5e2e3a14",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_shovel.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/diumoon_sword.png",
+      "size": 174,
+      "sha1": "33a8f17f3d9b93add9ea149ff63c41fc4430bc10",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/diumoon_sword.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/raw_diumoon.png",
+      "size": 204,
+      "sha1": "0da682132aa59b2c86c9fd8c74d474c1f89f7a84",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/item/raw_diumoon.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/models/armor/diumoon_layer_1.png",
+      "size": 160,
+      "sha1": "7ddd25a43c68f3bab6c1326d908fc4f25d4e823b",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/models/armor/diumoon_layer_1.png"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/models/armor/diumoon_layer_2.png",
+      "size": 160,
+      "sha1": "7ddd25a43c68f3bab6c1326d908fc4f25d4e823b",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/assets/kubejs/textures/models/armor/diumoon_layer_2.png"
+    },
+    {
+      "path": "kubejs/startup_scripts/diumoon.js",
+      "size": 2309,
+      "sha1": "e62e4dad215ad8543b62dcf982920dec45e4e258",
+      "url": "https://github.com/picmoon/sitemc/files/kubejs/startup_scripts/diumoon.js"
+    }
+  ]
+}
