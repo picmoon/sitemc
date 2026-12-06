@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diumoon - Telecharger le launcher</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; font-family: 'Segoe UI', Roboto, Arial, sans-serif; color: #efe9ff;
+    background: radial-gradient(circle at 20% 15%, #3a1c7a 0%, transparent 45%),
+                radial-gradient(circle at 85% 90%, #5a2aa8 0%, transparent 40%), #120a24;
+    display: flex; align-items: center; justify-content: center; padding: 24px; }
+  main { max-width: 520px; width: 100%; text-align: center; }
+  img { width: 120px; height: 120px; filter: drop-shadow(0 0 18px #8a5cff); }
+  h1 { font-size: 42px; letter-spacing: 10px; margin-top: 8px; }
+  .sub { color: #b9a6ee; letter-spacing: 3px; text-transform: uppercase; font-size: 13px; margin: 4px 0 28px; }
+  .btn { display: inline-block; padding: 16px 44px; font-size: 20px; font-weight: 700; letter-spacing: 2px;
+    color: #fff; text-decoration: none; border-radius: 12px;
+    background: linear-gradient(135deg, #7b4dff, #a05cff); box-shadow: 0 6px 22px rgba(123,77,255,.45); }
+  .btn:hover { filter: brightness(1.1); }
+  .note { color: #b9a6ee; font-size: 13px; margin-top: 10px; }
+  ol { text-align: left; margin: 32px auto 0; padding: 20px 24px 20px 44px; background: rgba(255,255,255,.06);
+    border-radius: 12px; line-height: 1.9; color: #d9ccff; }
+  .ip { margin-top: 22px; font-size: 14px; color: #b9a6ee; }
+  .ip button { margin-left: 8px; padding: 4px 12px; border: 1px solid #7b4dff; border-radius: 8px;
+    background: transparent; color: #efe9ff; cursor: pointer; font: inherit; }
+  code { background: rgba(255,255,255,.1); padding: 3px 8px; border-radius: 6px; color: #fff; }
+</style>
+</head>
+<body>
+<main>
+  <img src="logo.png" alt="Diumoon">
+  <h1>DIUMOON</h1>
+  <p class="sub">Serveur Faction</p>
+  <a class="btn" href="Diumoon-Setup.exe" download>TELECHARGER</a>
+  <p class="note">Windows uniquement</p>
+  <ol>
+    <li>Telecharge et installe le launcher</li>
+    <li>Ouvre Diumoon et connecte-toi avec ton compte Microsoft</li>
+    <li>Clique sur JOUER : tout s'installe automatiquement</li>
+  </ol>
+  <p class="ip">IP du serveur : <code id="ip">91.197.6.226:28668</code>
+    <button id="copy">Copier</button></p>
+</main>
+<script>
+  document.getElementById('copy').addEventListener('click', function () {
+    var b = this;
+    navigator.clipboard.writeText(document.getElementById('ip').textContent).then(function () {
+      b.textContent = 'Copie !'; setTimeout(function () { b.textContent = 'Copier'; }, 1500);
+    });
+  });
+</script>
+</body>
+</html>
